@@ -3,7 +3,6 @@
 **Connecteur non officiel, sans lien avec la SNCB/NMBS ni iRail.** Il amène
 les trains belges dans Gladys via [iRail](https://docs.irail.be/), l'API
 communautaire au-dessus des données ouvertes de la SNCB : sans compte ni clé.
-SNCB/NMBS est une marque de la Société nationale des chemins de fer belges.
 
 ## Ce que vous obtenez
 
