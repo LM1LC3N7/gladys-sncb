@@ -25,3 +25,7 @@
   stations, with the changes.
 - STIB-MIVB Brussels as a sister integration (`gladys-stib`), then TEC and
   De Lijn.
+
+## Decisions
+
+- Logo (2026-12-09): none. sncb.be and belgiantrain.be answer 403 or a Cloudflare captcha page to a plain request (blocked page = unreadable: no logo, no brand rules, no owner readable): marks attributed to "their respective owner"; the earlier owner name (not read on the site) removed.

@@ -53,3 +53,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+SNCB, NMBS and their logos are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by SNCB/NMBS or iRail.

@@ -74,3 +74,5 @@ par exemple `{{0.0.list}}` quand cette action est la première de la scène).
 L'intégration n'envoie à iRail que les identifiants des gares qu'elle lit.
 La position de la maison sert, dans l'intégration, à choisir les gares les
 plus proches et ne la quitte jamais.
+
+SNCB, NMBS et leurs logos sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec la SNCB/NMBS ni iRail, et non approuvée par eux.

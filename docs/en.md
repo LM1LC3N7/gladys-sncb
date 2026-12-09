@@ -2,8 +2,7 @@
 
 **Unofficial connector, not affiliated with SNCB/NMBS or iRail.** It brings the
 Belgian trains into Gladys through [iRail](https://docs.irail.be/), the
-community API over the SNCB open data: no account, no key. SNCB/NMBS is a
-trademark of the Société nationale des chemins de fer belges.
+community API over the SNCB open data: no account, no key.
 
 ## What you get
 
@@ -68,3 +67,5 @@ instance `{{0.0.list}}` when this action is the first of the scene).
 The integration sends iRail only the station ids it reads. The house
 location is used inside the integration to pick the nearest stations and
 never leaves it.
+
+SNCB, NMBS and their logos are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by SNCB/NMBS or iRail.
