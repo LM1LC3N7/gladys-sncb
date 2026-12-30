@@ -4,12 +4,13 @@
 
 import { WIDGET_COLORS } from '@gladysassistant/integration-sdk';
 import { T } from './i18n.js';
+import { dateFormatter } from './dateFormatter.js';
 
 const pick = (text, language) => (typeof text === 'string' ? text : (text[language] ?? text.en));
 
 function clock(iso, language) {
   try {
-    return new Intl.DateTimeFormat(language === 'en' ? 'en-GB' : `${language}-BE`, {
+    return dateFormatter(language === 'en' ? 'en-GB' : `${language}-BE`, {
       hour: '2-digit',
       minute: '2-digit',
       timeZone: 'Europe/Brussels',
